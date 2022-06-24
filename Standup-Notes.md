@@ -6,7 +6,7 @@
 - Roadblocks: None so far.
 
 #### Friday June 23
-- Worked on: Initial Database Design, POJO models, Javalin endpoints
+- Worked on: Initial Database Design, POJO models, Javalin endpoints, Basic front-end design (for reference)
 - Will Work on: Implement controller->service->DAO->database for endpoints
 - Roadblocks: None so far.
 
