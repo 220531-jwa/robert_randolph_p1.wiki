@@ -6,9 +6,9 @@
 - Roadblocks: None so far.
 
 #### Friday June 23
-- Worked on...
-- Will Work on...
-- Roadblocks...
+- Worked on: Initial Database Design, POJO models, Javalin endpoints
+- Will Work on: Implement controller->service->DAO->database for endpoints
+- Roadblocks: None so far.
 
 # Week 2
 
