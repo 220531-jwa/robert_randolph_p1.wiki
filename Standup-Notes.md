@@ -35,7 +35,7 @@
 #### Friday July 01
 - Worked on: Request front/end almost done.
 - Will Work on: Finishing touches on request, testing
-- Roadblocks...
+- Roadblocks: None so far
 
 # Week 3
 
