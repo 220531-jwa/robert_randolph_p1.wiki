@@ -33,8 +33,8 @@
 - Roadblocks: None so far
 
 #### Friday July 01
-- Worked on...
-- Will Work on...
+- Worked on: Request front/end almost done.
+- Will Work on: Finishing touches on request, testing
 - Roadblocks...
 
 # Week 3
